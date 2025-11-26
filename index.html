@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit SOS: Identifique Seu Tipo de Pele</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { text-align: center; padding: 30px 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border-radius: 10px; margin-bottom: 30px; }
+        .header h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+        .header p { font-size: 16px; opacity: 0.95; }
+        .problem, .solution { padding: 25px; border-radius: 8px; margin-bottom: 30px; }
+        .problem { background: #fff3cd; border-left: 4px solid #ffc107; }
+        .problem h2 { color: #856404; }
+        .solution { background: #d4edda; border-left: 4px solid #28a745; }
+        .solution h2 { color: #155724; }
+        ul { list-style: none; padding-left: 0; }
+        li { padding: 8px 0 8px 25px; position: relative; }
+        .problem li:before { content: "✗"; left: 0; position: absolute; color: #dc3545; font-weight: bold; }
+        .solution li:before { content: "✓"; left: 0; position: absolute; color: #28a745; font-weight: bold; }
+        .benefits { margin-bottom: 30px; }
+        .benefits h2 { text-align: center; color: #667eea; margin-bottom: 20px; }
+        .benefit-item { background: #f8f9fa; padding: 15px; margin-bottom: 15px; border-left: 3px solid #667eea; border-radius: 8px; }
+        .price-box { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 30px; border-radius: 10px; text-align: center; }
+        .price-box .old-price { text-decoration: line-through; opacity: 0.8; }
+        .price-box .new-price { font-size: 42px; font-weight: bold; }
+        .cta-button { background: #ffc107; border: none; padding: 18px 40px; width: 100%; border-radius: 50px; font-size: 20px; font-weight: bold; cursor: pointer; }
+        .cta-button:hover { background: #ffcd39; }
+        .urgency { background: #fff3cd; padding: 15px; text-align: center; border-radius: 8px; border: 2px solid #ffc107; margin-bottom: 20px; }
+        .faq { margin-top: 40px; padding-top: 30px; border-top: 2px solid #eee; }
+        .faq-item { background: #f8f9fa; padding: 15px; margin-bottom: 15px; border-radius: 8px; }
+        @media (max-width: 480px) {
+            .header h1 { font-size: 22px; }
+            .header p { font-size: 14px; }
+            .price-box .new-price { font-size: 32px; }
+            .cta-button { font-size: 18px; padding: 15px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌸 Kit SOS: Identifique Seu Tipo de Pele</h1>
+            <p>Pare de gastar dinheiro com produtos errados e descubra exatamente o que sua pele precisa</p>
+        </div>
+
+        <div class="problem">
+            <h2>Você está cansada de...</h2>
+            <ul>
+                <li>Comprar produtos caros que não funcionam?</li>
+                <li>Ver sua pele piorar mesmo usando bons produtos?</li>
+                <li>Não saber se sua pele é oleosa, seca ou mista?</li>
+                <li>Gastar fortunas em tentativa e erro?</li>
+                <li>Sentir que sua rotina de skincare não traz resultados?</li>
+            </ul>
+        </div>
+
+        <div class="solution">
+            <h2>Imagine se você pudesse...</h2>
+            <ul>
+                <li>Identificar seu tipo de pele em apenas 30 minutos</li>
+                <li>Saber exatamente quais ingredientes procurar</li>
+                <li>Criar uma rotina personalizada</li>
+                <li>Economizar centenas de reais</li>
+                <li>Transformar sua pele em semanas</li>
+            </ul>
+        </div>
+
+        <div class="benefits">
+            <h2>O que você vai receber:</h2>
+            <div class="benefit-item"><h3>📋 Teste Prático</h3><p>Método simples para identificar seu tipo de pele em casa</p></div>
+            <div class="benefit-item"><h3>🎯 Checklist por Tipo</h3><p>Checklist detalhado para cada tipo de pele</p></div>
+            <div class="benefit-item"><h3>💎 Guia de Produtos</h3><p>Ingredientes e texturas ideais para seu tipo de pele</p></div>
+        </div>
+
+        <div class="urgency"><p>⚡ OFERTA LIMITADA: Apenas R$ 19,90!</p></div>
+
+        <div class="price-box">
+            <div class="old-price">De R$ 39,90</div>
+            <div class="new-price">R$ 19,90</div>
+            <button class="cta-button" onclick="alert('Redirecionar para checkout')">RECEBER AGORA</button>
+        </div>
+    </div>
+</body>
+</html>
